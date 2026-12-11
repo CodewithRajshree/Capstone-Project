@@ -1,0 +1,36 @@
+:root{
+    --bg: #ffffff;
+    --tint:#fff6f5;
+    --text: #333333;
+    --muted: #666666;
+    --line:#d8ddec;
+    --orange:#ff5a43;
+
+}
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 72px;
+
+}
+body{
+    padding-top: 56px;
+    background-color: var(--bg);
+    color: var(--text);
+    font-family: "Montserat",Arial,  sans-serif;
+    line-height:1.6;
+}
+h2{
+    font-weight: 600;
+}
+.form-control{
+    background: var(--bg);
+    color: var(--text);
+    border: 1px solid var(--line);
+    border-radius: 4px;
+}
+.form-control:focus{
+    background: var(--bg);
+    color: var(--text);
+    background-color: #ff5a43;
+    box-shadow: 0 0 0 3px rgba(255,60,67,0.3);
+}
